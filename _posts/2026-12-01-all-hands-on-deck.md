@@ -5,7 +5,7 @@ layout: news-item
 title: 'All Hands On Deck! Help Launch CLBSJ into New Waters'
 author: Big News, a Request for Help, and a Call to Prayer from Laura Gottwald and Amy Dalton
 series:
-image_filename: 
+image_filename: Tomorrow.jpg
 ---
 
 Blessed Advent and Giving Tuesday greetings! We are writing this note in the wake of a particularly exciting conference of the Society of Biblical Literature which provided both an opportunity to look back and to look forward. In this spirit, we ask you to join with us in discernment and support at this critical time.
@@ -24,7 +24,7 @@ Specifically, we have two short-term goals:
 1. To raise $100K to cover transition costs like moving, shelving, and initial rent payments.
 2. To triple our monthly donations to cover increased rent and related costs.
 
-Would you be able to help us reach these goals? Whether you’d prefer to make a one-time gift, or start or increase a monthly gift, you can do so at https://clbsj.org/donate/
+Would you be able to help us reach these goals? Whether you’d prefer to make a one-time gift, or start or increase a monthly gift, you can do so at [clbsj.org/donate](https://clbsj.org/donate/)
 
 Many assume CLBSJ has an endowment or an institutional partner, but we are independent. All of the work we’ve done for the past 17 years has been funded solely by the generous support of committed individuals. As we face the changes ahead, we know we need to identify new sources of support. Any suggestions or advice you might have toward this end would be greatly appreciated.
 
@@ -37,5 +37,7 @@ Thank you sincerely for considering this request, and for all that you do for ju
 Looking forward,<br>
 Laura Gottwald & Amy Dalton
 
-P.S. If there were ever a time to dig deep for the vision of this small but inspired organization, this is it! Please make your gift today at https://clbsj.org/donate/ <br>
+P.S. If there were ever a time to dig deep for the vision of this small but inspired organization, this is it! Please make your gift today at [clbsj.org/donate](https://clbsj.org/donate/) <br>
 We’re available to talk if you have any questions or ideas.
+
+Image from “Children of Men,” [reviewed by Stephen Benedict Dyson](https://medium.com/@stephendyson/humanities-house-fall-2018-film-series-1-children-of-men-252be10dd06d)

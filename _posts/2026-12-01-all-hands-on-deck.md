@@ -34,8 +34,8 @@ We also ask that you join us at the prayer bench during this time of transition.
 
 Thank you sincerely for considering this request, and for all that you do for justice!
 
-Looking forward,
+Looking forward,<br>
 Laura Gottwald & Amy Dalton
 
-p.s. If there was ever a time to dig deep for the vision of this small but inspired organization, this is it! Please make your gift today at https://clbsj.org/donate/
+p.s. If there was ever a time to dig deep for the vision of this small but inspired organization, this is it! Please make your gift today at https://clbsj.org/donate/<br>
 We are available to talk if you have any questions or ideas.

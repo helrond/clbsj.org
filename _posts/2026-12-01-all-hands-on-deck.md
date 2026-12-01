@@ -38,6 +38,5 @@ Looking forward,<br>
 Laura Gottwald & Amy Dalton
 
 P.S. If there were ever a time to dig deep for the vision of this small but inspired organization, this is it! Please make your gift today at [clbsj.org/donate](https://clbsj.org/donate/) <br>
-We’re available to talk if you have any questions or ideas.
 
 <em>Image from “Children of Men,” [reviewed by Stephen Benedict Dyson](https://medium.com/@stephendyson/humanities-house-fall-2018-film-series-1-children-of-men-252be10dd06d)</em>

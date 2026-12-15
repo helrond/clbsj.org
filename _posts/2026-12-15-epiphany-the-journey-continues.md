@@ -7,8 +7,6 @@ event_dates:
     time: '7:00pm Eastern Time (US and Canada)'
 series:
   - scholar-activist-encounters
-vimeo_id: ''
-image: 
 ---
 
 In honor of Epiphany, we will delve into the forced migration journey that is enfolded into the Three Kings story. We will be joined by Rev. Dr. Safwat Marzouk, Egyptian Hebrew Bible Scholar and member of the Presbytery of the James (PCUSA), and Carlos Alonso, Director of Organizing for Proyecto Faro.

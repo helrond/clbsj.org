@@ -10,11 +10,13 @@ series:
 image_filename: Jan6-EpiphanyJourneyContinues.jpg
 ---
 
-In honor of Epiphany, we will delve into the forced migration journey that is enfolded into the Three Kings story. We will be joined by Rev. Dr. Safwat Marzouk, Egyptian Hebrew Bible Scholar and member of the Presbytery of the James (PCUSA), and Carlos Alonso, Director of Organizing for Proyecto Faro.
+In honor of Epiphany, also known as Three Kings Day or Día de Los Reyes, we will delve into the forced migration journey that is enfolded into the Three Kings story. In conversation with Hebrew Bible Scholar Safwat Marzouk and immigrant rights organizer Carlos Alonso, we will ask: who in the story are we the most similar to in this story? how do the dreams of Joseph inform our understanding of the dreams and nightmares of migrants today? how does focusing on this migration journey change how we experience what is revealed on Epiphany?
 
-This event is part of the Faith in Migration Series and is open to clergy and lay leaders involved or interested in migrant rights organizing. Please share your affiliation(s) using the Organization field.
+This event is organized by Faith Allies for Immigrant Rights (FAIR), which includes the Hudson River Presbytery Immigration Partnership, South Church, Proyecto Faro, and the Center and Library for the Bible and Social Justice.
 
 {% include registration-button.html link="https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration" %}
+
+Please Note: This event is open to clergy, lay leaders, scholars, students and grassroots activists involved or interested in immigrant rights organizing. In order to build trust, we ask that when you register, you share your affiliation(s) using the Organization field.
 
 ## Speaker Bios
 

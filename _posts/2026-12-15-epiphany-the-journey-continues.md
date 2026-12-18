@@ -14,7 +14,7 @@ In honor of Epiphany, also known as Three Kings Day or Día de Los Reyes, we wil
 
 This event is organized by Faith Allies for Immigrant Rights (FAIR), which includes the Hudson River Presbytery Immigration Partnership, South Church, Proyecto Faro, and the Center and Library for the Bible and Social Justice.
 
-[CLICK HERE TO REGISTER](https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration)
+<b>[CLICK HERE TO REGISTER](https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration)</b>
 
 {% include registration-button.html link="https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration" %}
 

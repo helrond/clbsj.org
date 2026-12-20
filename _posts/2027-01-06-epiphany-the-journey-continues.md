@@ -12,13 +12,16 @@ image_filename: Jan6-EpiphanyJourneyContinues.jpg
 
 In honor of Epiphany, also known as Three Kings Day or Día de Los Reyes, we will delve into the forced migration journey that is enfolded into the Three Kings story. In conversation with Hebrew Bible Scholar Safwat Marzouk and immigrant rights organizer Carlos Alonso, we will ask: Who in the story are we the most similar to? How do the dreams of Joseph inform our understanding of the dreams and nightmares of migrants today? How does focusing on this migration journey change how we experience what is revealed on Epiphany?
 
-This event is organized by Faith Allies for Immigrant Rights (FAIR), which includes the Hudson River Presbytery Immigration Partnership, South Church, Proyecto Faro, and the Center and Library for the Bible and Social Justice.
-
-<b>[CLICK HERE TO REGISTER](https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration)</b>
-
 {% include registration-button.html link="https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration" %}
 
-Please Note: This event is open to clergy, lay leaders, scholars, students and grassroots activists involved or interested in immigrant rights organizing. In order to build trust, we ask that when you register, you share your affiliation(s) using the Organization field.
+This event builds on sessions we have held for the past two years in which we have sought to unpack the difficulty and tragedy which surrounded the birth and growth of Jesus Christ. Archives of these can be accessed at the links below, and a study guide is also available for the 2026 event. This year's event is organized and supported by the Faith Allies for Immigrant Rights (FAIR) Network.
+
+> Watch the 2025 Archive: [Tragedy and Epiphany](https://clbsj.org/events/2024/12/09/tragedy-and-epiphany/)
+> Watch the 2026 Archive: [Epiphany In Exile](https://clbsj.org/events/2026/01/30/epiphany-in-exile/)
+> [Reflection Questions for the 2026 Session](https://clbsj.org/assets/Epiphany2027.pdf)
+> [Register for the January 6, 2027 Session](https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration)
+
+Please Note: This event is open to faith-rooted immigrant solidarity activists of all backgrounds. In order to build trust, we ask that when you register, you share your affiliation(s) using the Organization field.
 
 ## Speaker Bios
 

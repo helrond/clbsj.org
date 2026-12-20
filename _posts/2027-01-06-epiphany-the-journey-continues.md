@@ -16,9 +16,9 @@ In honor of Epiphany, also known as Three Kings Day or Día de Los Reyes, we wil
 
 This event builds on sessions we have held for the past two years in which we have sought to unpack the difficulty and tragedy which surrounded the birth and growth of Jesus Christ. Archives of these can be accessed at the links below, and a study guide is also available for the 2026 event. This year's event is organized and supported by the Faith Allies for Immigrant Rights (FAIR) Network.
 
-> Watch the 2025 Archive: [Tragedy and Epiphany](https://clbsj.org/events/2024/12/09/tragedy-and-epiphany/)
-> Watch the 2026 Archive: [Epiphany In Exile](https://clbsj.org/events/2026/01/30/epiphany-in-exile/)
-> [Reflection Questions for the 2026 Session](https://clbsj.org/assets/Epiphany2027.pdf)
+> Watch the 2025 Archive: [Tragedy and Epiphany](https://clbsj.org/events/2024/12/09/tragedy-and-epiphany/)<br>
+> Watch the 2026 Archive: [Epiphany In Exile](https://clbsj.org/events/2026/01/30/epiphany-in-exile/)<br>
+> [Reflection Questions for the 2026 Session](https://clbsj.org/assets/Epiphany2027.pdf)<br>
 > [Register for the January 6, 2027 Session](https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration)
 
 Please Note: This event is open to faith-rooted immigrant solidarity activists of all backgrounds. In order to build trust, we ask that when you register, you share your affiliation(s) using the Organization field.

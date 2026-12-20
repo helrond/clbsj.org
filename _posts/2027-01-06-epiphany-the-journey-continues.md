@@ -10,7 +10,7 @@ series:
 image_filename: Jan6-EpiphanyJourneyContinues.jpg
 ---
 
-In honor of Epiphany, also known as Three Kings Day or Día de Los Reyes, we will delve into the forced migration journey that is enfolded into the Three Kings story. In conversation with Hebrew Bible Scholar Safwat Marzouk and immigrant rights organizer Carlos Alonso, we will ask: Who in the story are we the most similar to? How do the dreams of Joseph inform our understanding of the dreams and nightmares of migrants today? How does focusing on this migration journey change how we experience what is revealed on Epiphany?
+In honor of Epiphany, also known as Three Kings Day or Día de Los Reyes, we will delve into the forced migration journey that is enfolded into the Three Kings story. In conversation with Hebrew Bible Scholar Safwat Marzouk and immigrant rights organizer Carlos Alonso, we will ask: Who in the story are we the most similar to? How do the dreams of Joseph and the Maji inform our understanding of the dreams and nightmares of migrants today? How does focusing on this migration journey change how we experience what is revealed on Epiphany?
 
 {% include registration-button.html link="https://us02web.zoom.us/meeting/register/OaPR3P5VTjm802hVEmYg_w#/registration" %}
 
